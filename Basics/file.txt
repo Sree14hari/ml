@@ -1,0 +1,1 @@
+Do you want me to help you frame a proper SIH problem statement (the way they expect it in proposals), or do you want me to help with the technical workflow (data → model → app) first?
